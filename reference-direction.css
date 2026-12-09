@@ -1,0 +1,234 @@
+/* v16 · 기후구조대의 사진 장면, Cura의 제품 공개와 화면 중심 구성,
+   닥토의 절제된 정보 위계를 갈지도의 자료와 색으로 다시 구성한다. */
+
+/* 대기 표지: 이름과 원본 심볼을 크게 남긴다. */
+.cover{background:#FAF7F2;color:#2F2A24}.cover::before{display:none}
+.cover .brand-cover{left:100px;top:205px;display:block}.cover .brand-cover img{display:none}
+.cover .cover-name{font-size:236px;font-weight:790;color:#654B3C;letter-spacing:-.075em}
+.cover .cover-line{top:528px;left:110px;width:100px;border-color:#9D5136}
+.cover .cover-tagline{top:574px;left:110px;font-size:43px;font-weight:430;line-height:1.4;color:#2F2A24}
+.cover .cover-mark{display:block;left:auto;right:165px;top:174px;width:330px;height:480px;opacity:1}
+.cover .cover-meta,.cover .cover-date{color:#796E63}
+.cover .cover-journey{display:none}
+
+/* 네 버튼 예시는 HTML로 재구성. 다음 장의 실제 관찰 사례와 구분한다. */
+.which{background:#FFF;color:#2F2A24}
+.four-buttons-experience{position:absolute;margin:0}
+.which .footnote{left:100px;right:100px;bottom:82px;font-size:16px;color:#796E63}
+.which .footer,.which .page-no{color:#796E63}
+
+/* 증거 페이지: 설명용 타일보다 세 실제 화면 조각에 지면을 배정. */
+.information .headline{left:100px;top:62px;font-size:69px;line-height:1.2}
+.information .info-row{left:100px;top:177px;width:850px;display:flex;gap:12px}
+.information .info-tile{height:auto;min-height:0;padding:10px 23px;background:#EFE9E2!important;color:#654B3C!important;border-radius:50px}
+.information .info-tile h3{font-size:23px;font-weight:550}
+.information .problem-cases{left:100px;right:100px;top:270px;gap:43px}
+.information .problem-crop{height:366px;padding:18px;background:#F8F5F0;border:0;box-shadow:0 8px 26px #654B3C0B}
+.information .problem-case:first-child .problem-crop{padding-top:94px}
+.information .problem-case:first-child .problem-crop img{height:246px}
+.information .problem-voice{top:18px;font-size:31px}
+.information .problem-case h3{margin-top:25px;font-size:29px;line-height:1.35}
+.information .problem-case figcaption{margin-top:15px;font-size:18px;line-height:1.45}
+.information .footnote{bottom:83px;font-size:16px}
+
+/* 사진을 배경 크기로 사용하는 현장 장면. 오른쪽은 관찰 내용의 지면. */
+.field{background:#211E1A;color:#FAF7F2}
+.field::before{content:'';position:absolute;inset:0 0 0 760px;background:#FAF7F2}
+.field .field-gallery{display:contents}
+.field .field-photo:first-child{position:absolute;inset:0 auto 0 0;width:760px;height:900px;margin:0}
+.field .field-photo:first-child img{width:100%;height:100%;object-fit:cover;object-position:55% center;box-shadow:none;border:0}
+.field .field-photo:first-child::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#17120EC9 0%,#17120E99 29%,#17120E0D 64%,#17120EC9 100%);pointer-events:none}
+.field .field-photo:first-child figcaption{position:absolute;left:70px;bottom:90px;z-index:2;margin:0;color:#F0E7DD;font-size:18px}
+.field .headline{left:75px;top:104px;width:610px;font-size:77px;line-height:1.23;color:#FAF7F2;z-index:3}
+.field .field-tag{left:80px;top:341px;width:600px;font-size:26px;color:#FFC19A;z-index:3}
+.field .field-photo:last-child{position:absolute;left:840px;top:62px;width:665px;margin:0}
+.field .field-photo:last-child img{width:665px;height:450px;object-fit:cover;object-position:center 40%;border:0;box-shadow:none}
+.field .field-photo:last-child figcaption{margin:19px 0 0;font-size:20px;color:#796E63}
+.field .field-findings{left:845px;top:580px;width:660px;gap:16px;color:#2F2A24}
+.field .field-finding{padding-top:15px;gap:20px;border-color:#D7CFC5}
+.field .field-finding p{font-size:28px;font-weight:550}
+.field .footnote{left:845px;right:90px;bottom:83px;font-size:16px;color:#796E63}
+.field .footer{color:#796E63}.field .footer>span:first-child{color:#F0E7DD}
+
+/* 세 요구는 밝은 지면 위의 큰 동사로. 집단별 효과를 주장하지 않는다. */
+.users{background:#FFF;color:#2F2A24}
+.users .headline{top:72px;font-size:72px}
+.users .user-grid{top:354px}
+.users .user-cell{border-color:#D7CFC5}
+.users .user-cell .user-name{font-size:22px;color:#796E63}
+.users .user-cell .user-action{font-size:73px;line-height:1.12;font-weight:750;color:#654B3C;margin:24px 0 29px}
+.users .user-cell .user-need{font-size:27px;color:#2F2A24}
+.users .reading-wave i{background:#9D5136}.users .requirement-0>span{color:#796E63}
+.users .type-small{color:#A18C7D}.users .type-large{background:#211E1A;color:#FAF7F2}
+.users .requirement-2 .icon{color:#654B3C}.users .access-checks span{color:#654B3C;border-color:#D7CFC5;border-radius:4px}
+.users .footnote,.users .footer{color:#796E63}
+
+/* 문제 정의: 도식 설명을 줄이고 한 문장을 중심에 남긴다. */
+.connection .headline{left:160px;top:192px;width:1280px;font-size:102px;text-align:center;line-height:1.27;font-weight:720}
+.connection .headline .line:last-child{color:#FFC19A}
+.connection .problem-journey{left:220px;right:220px;top:687px;gap:50px;text-align:center}
+.connection .journey-connection,.connection .stop-number,.connection .problem-stop p{display:none}
+.connection .problem-stop h3{margin:0;font-size:27px;font-weight:430;color:#BFAF9F}
+.connection .own-device{left:170px;right:170px;top:568px;justify-content:center;border:0;padding:0;font-size:31px;font-weight:400;color:#FAF7F2}
+.connection .own-device .icon{color:#DCC3AD;width:36px;height:36px}
+.connection .footnote{font-size:16px;color:#9D8D7E}
+
+/* 제품 공개: 실제 첫 화면과 목록 설계 화면이 겹치는 목업 구성. */
+.reveal{background:#EDE3DA;color:#211E1A}
+.reveal::before{content:'';position:absolute;left:905px;top:35px;width:720px;height:840px;background:#DFC7B5;border-radius:48% 0 0 48%}
+.reveal .headline{left:95px;top:128px;font-size:39px;font-weight:430;color:#654B3C}
+.reveal .reveal-name{left:80px;top:226px;font-size:222px;color:#654B3C;letter-spacing:-.075em}
+.reveal .reveal-sub{left:100px;top:514px;font-size:28px;font-weight:400;color:#2F2A24;width:735px;line-height:1.6}
+.reveal .reveal-main{left:1160px;top:148px;width:300px;height:625px;z-index:2}
+.reveal .reveal-secondary{left:935px;top:245px;width:260px;height:540px;z-index:1}
+.reveal-secondary .device-body{transform:rotateY(-14deg) rotateX(4deg) rotateZ(-12deg)}
+.reveal .reveal-path{left:100px;bottom:126px;font-size:22px;color:#796E63}
+.reveal .footer{color:#796E63}
+
+/* 앱 설명은 Cura처럼 화면의 비중을 키우고, 빈 색면 패널은 줄인다. */
+.visit{background:#FAF7F2}
+.visit .headline{font-size:73px}
+.visit .visit-fact{border:0;padding-left:0}
+.visit .visit-fact p{font-size:33px}.visit .visit-fact small{font-size:20px}
+.delivery{background:#F2EAE1;color:#2F2A24}
+.delivery .headline{font-size:78px;color:#2F2A24}
+.delivery .order-state{background:transparent;border:0;padding:0 20px 0 0;color:#2F2A24}
+.delivery .order-state small{font-size:22px;color:#9D5136;opacity:1}
+.delivery .order-state h3{font-size:60px;margin:16px 0 15px}
+.delivery .order-state p{font-size:25px;color:#796E63}
+.delivery .state-arrow{color:#9D5136}
+.delivery .transfer-label{color:#654B3C;font-size:31px;font-weight:550}
+.delivery .order-waiting{color:#654B3C;border-color:#BBA28F}
+.delivery .footnote,.delivery .footer{color:#796E63}
+.choose .demo-panel .demo-screen-caption{margin-top:18px}
+.modes .mode-settings{width:360px;left:100px;top:425px;box-shadow:none}
+.modes .mode-caption{top:682px;font-size:27px}
+
+/* 시스템 설명은 연결선과 세 동작에 집중. */
+.recovery{background:#F7F3ED;color:#2F2A24}
+.recovery .headline{color:#2F2A24}
+.recovery .system-node{border:0;background:transparent;color:#2F2A24}
+.recovery .system-node .icon{color:#654B3C}
+.recovery .system-links svg{color:#A58C79}.recovery .system-links .acknowledgement{stroke:#9D5136}
+.recovery .send-label,.recovery .deliver-label{color:#796E63}
+.recovery .failure-label{background:#F7F3ED;color:#9D5136}.recovery .ack-label{color:#9D5136}
+.recovery .recovery-route{background:#EDE3DA;border:0;color:#2F2A24}
+.recovery .recovery-route h3,.recovery .recovery-step p{color:#796E63}
+.recovery .recovery-step strong{font-weight:650}.recovery .step-index,.recovery .recovery-next{color:#9D5136}
+.recovery .recovery-tech,.recovery .footnote,.recovery .footer{color:#796E63}
+
+/* 도달점은 확인된 자료의 세 범위를 분명하게 나눈다. */
+.outcome{background:#FFF;color:#2F2A24}
+.outcome .headline{left:100px;top:90px;font-size:76px;color:#2F2A24}
+.outcome .outcome-grid{left:750px;right:100px;top:116px;display:flex;flex-direction:column;gap:35px}
+.outcome .outcome-cell{padding:23px 0 0;border-top:1px solid #D7CFC5}
+.outcome .outcome-cell h3{font-size:25px;color:#9D5136;margin-bottom:18px;font-weight:600}
+.outcome .outcome-cell p{font-size:33px;color:#2F2A24;font-weight:450;line-height:1.5}
+.outcome .blank-rule{display:none}.outcome .footnote,.outcome .footer{color:#796E63}
+
+/* 갈지도가 중심인 방사형 구조는 유지하고, 지면과 노드의 명암을 정리한다. */
+.expansion{background:#FAF7F2;color:#2F2A24}
+.expansion .expansion-links svg{stroke:#B89D86}
+.expansion .expansion-core{background:#654B3C;color:#FAF7F2;box-shadow:none}
+.expansion .expansion-leaf{background:#EFE5DA;border:0;border-radius:20px;color:#2F2A24}
+.expansion .expansion-leaf .icon{color:#654B3C}
+.expansion .network-packet{background:#9D5136}
+.expansion .footnote,.expansion .footer{color:#796E63}
+
+/* v17 · 예시 재구성, 여백·움직임·말풍선 보정. 앱 이미지 색은 보존한다. */
+:root{--slide-cream:#FAF7F2}
+.which,.information,.users,.outcome{background:var(--slide-cream)}
+.which .headline{left:100px;top:119px;max-width:none;width:1400px;font-size:68px;line-height:1.2;color:#2F2A24}
+.which .four-buttons-experience{left:240px;top:302px;width:1120px;height:410px;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr);gap:52px 88px;margin:0}
+.example-button{display:flex;align-items:center;justify-content:center;background:#EDE3DA;border:1.5px solid #CEBAA9;border-radius:32px;color:#654B3C;font-size:56px;font-weight:530;letter-spacing:-.04em;box-shadow:0 8px 20px #654B3C07}
+.information .headline{top:80px;font-size:64px;max-width:930px}
+.information .info-row{left:1120px;right:auto;top:80px;width:380px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.information .info-tile{padding:8px 12px;text-align:center}
+.information .info-tile h3{font-size:20px;font-weight:500}
+.information .problem-cases{top:240px}
+.information .problem-crop{height:350px}
+.information .problem-case:first-child .problem-crop{padding-top:85px}
+.information .problem-case:first-child .problem-crop img{height:242px}
+.reveal::before{display:none}
+.reveal-backdrop{position:absolute;left:905px;top:35px;width:720px;height:840px;background:#DFC7B5;border-radius:48% 0 0 48%;pointer-events:none;z-index:0}
+.delivery .order-state-story{left:100px;top:405px;display:grid;grid-template-columns:280px 140px 280px;gap:40px;align-items:center}
+.delivery .order-state{width:280px;min-width:0}
+.delivery .state-arrow{display:flex;align-items:center;justify-content:center;width:140px;min-width:140px;height:110px;font-size:76px;font-weight:350;line-height:1;color:#9D5136}
+.feedback .feedback-bubble{border-radius:52px}
+.feedback .feedback-bubble::before{content:none}
+.feedback .feedback-bubble::after{width:64px;height:56px;bottom:12px;clip-path:path('M0 0 C20 7 32 30 57 42 Q66 46 59 49 C39 56 15 49 0 35 Z');background:inherit}
+.feedback .bubble-0::after,.feedback .bubble-2::after{right:-28px;left:auto}
+.feedback .bubble-1::after{left:-28px;right:auto;transform:scaleX(-1)}
+
+/* v18 · 역할별로 묶지 않고 다섯 명을 같은 크기로 소개한다. */
+.team{background:#211E1A;color:#FAF7F2}
+.team .headline{left:100px;top:100px;font-size:78px;line-height:1.25}
+.team-grid{position:absolute;left:100px;right:100px;top:320px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px}
+.team-card{text-align:center;min-width:0}
+.team-initial{display:flex;align-items:center;justify-content:center;width:132px;height:132px;margin:0 auto 38px;border:1px solid #A58C79;border-radius:50%;background:#352A23;font-size:52px;font-weight:350;color:#DBC6B8}
+.team-name{min-height:92px;font-size:34px;line-height:1.3;letter-spacing:-.025em;font-weight:530;white-space:normal;word-break:keep-all}
+.team-role{font-size:23px;line-height:1.5;letter-spacing:-.015em;font-weight:400;color:#FFC19A;margin-top:16px}
+.team .footer{color:#BFAF9F}
+
+/* v19 · 질문 공개/복귀, 관찰 장면의 대비, 마무리 색면과 넉넉한 본문. */
+.example-button{position:relative;display:block;perspective:1200px;background:transparent;border:0;box-shadow:none}
+.quiz-turn{position:absolute;inset:0;transform-style:preserve-3d}
+.quiz-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:20px;border-radius:32px;border:1.5px solid #CEBAA9;background:#EDE3DA;backface-visibility:hidden;box-shadow:0 8px 20px #654B3C07}
+.quiz-answer{transform:rotateY(180deg);background:#654B3C;color:#FAF7F2;font-size:43px;font-weight:500}
+.quiz-answer .icon{width:58px;height:58px;color:#FAF7F2}
+.field .field-photo:first-child::after{background:linear-gradient(180deg,#17120ED9 0%,#17120EB3 38%,#17120E1A 68%,#17120ED9 100%)}
+.choose .demo-grid{top:195px}
+.choose .demo-grid .phone{width:260px;height:540px}
+.feedback .feedback-bubble{padding:30px 44px;isolation:isolate}
+.feedback .feedback-text{position:relative;z-index:1;font-size:27px;line-height:1.5;margin:0}
+.feedback .bubble-0{left:660px;top:75px;width:850px}
+.feedback .bubble-1{left:105px;top:410px;width:800px}
+.feedback .bubble-2{left:660px;top:620px;width:850px}
+.feedback .feedback-bubble::after{z-index:0;pointer-events:none}
+.feedback .bubble-0::after,.feedback .bubble-2::after{right:-40px}
+.feedback .bubble-1::after{left:-40px}
+.expansion{background:#9D5136;color:#FAF7F2}
+.expansion .expansion-core{background:#FAF7F2;color:#654B3C}
+.expansion .expansion-leaf{background:#F2DAC9;color:#2F2A24}
+.expansion .expansion-links svg{stroke:#E4B59B}
+.expansion .network-packet{background:#FAF7F2}
+.expansion .footnote,.expansion .footer{color:#F1D5C2}
+.team{background:#F2DAC9;color:#2F2A24}
+.team .team-initial{background:#FAF7F2;color:#654B3C;border-color:#C7A58B}
+.team .team-role{color:#8B452F}
+.team .footer{color:#786150}
+
+/* v20 · 필드트립 상황과 BI. 앱 서체 견본에만 공식 KoddiUD 원본을 사용한다. */
+@font-face{font-family:GaljidoKoddiUD;src:url('fonts/KoddiUDOnGothic-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:GaljidoKoddiUD;src:url('fonts/KoddiUDOnGothic-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+.situations{background:#211E1A;color:#FAF7F2}
+.situations-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.situations-shade{position:absolute;inset:0;background:linear-gradient(180deg,#17120EEB 0%,#17120EB8 35%,#17120EBC 73%,#17120EEB 100%)}
+.situations .headline{left:100px;top:64px;font-size:60px;line-height:1.25;letter-spacing:-.045em}
+.situation-card{position:absolute;padding:23px 32px;border-radius:46px;white-space:pre-line;font-size:27px;font-weight:450;line-height:1.45;text-align:center;color:#2F2A24;background:#FAF3EA;box-shadow:0 14px 38px #00000026}
+.situation-0{left:180px;top:240px;width:620px}
+.situation-1{left:920px;top:280px;width:560px;background:#F1D0B6}
+.situation-2{left:100px;top:445px;width:580px;background:#E7CFBD}
+.situation-3{left:820px;top:480px;width:610px}
+.situation-4{left:220px;top:650px;width:600px}
+.situation-5{left:960px;top:690px;width:540px;background:#F1D0B6}
+.situations .footnote{left:100px;bottom:79px;font-size:16px;color:#D9C7B7}
+.situations .footer{color:#D9C7B7}
+.identity{background:#EDE3DA;color:#2F2A24}
+.identity .headline{left:100px;top:80px;font-size:74px;line-height:1.25}
+.identity-logo{position:absolute;left:100px;top:235px;width:480px;display:flex;flex-direction:column;align-items:center;gap:28px}
+.identity-symbol{width:180px;height:auto;aspect-ratio:906/1150;object-fit:contain}
+.identity-logo-caption{font-size:27px;font-weight:450;color:#654B3C}
+.identity-palette{position:absolute;left:100px;top:610px;width:480px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.identity-swatch{padding:23px 22px;border-radius:20px;border:1px solid #CBB6A5}
+.identity-swatch h3{font-size:23px;font-weight:500;margin-bottom:14px}.identity-swatch p{font-size:20px;letter-spacing:.015em}
+.identity-swatch.swatch-0{background:#654B3C;color:#FAF8F5;border-color:#654B3C}.identity-swatch.swatch-1{background:#EDE3DA;color:#654B3C}
+.identity-color-caption{grid-column:1/-1;font-size:23px;color:#654B3C;margin-top:2px}
+.identity-typography{position:absolute;left:690px;top:235px;width:810px;padding:36px 40px 35px;background:#FFFCF7;border-radius:36px;box-shadow:0 16px 42px #654B3C0B}
+.identity-type-label{font-size:20px;line-height:1.5;color:#796E63}
+.identity-font-name{font-family:GaljidoKoddiUD,sans-serif;font-size:48px;font-weight:700;line-height:1.3;letter-spacing:0;margin-top:15px;color:#654B3C}
+.identity-font-sample{font-family:GaljidoKoddiUD,sans-serif;font-size:54px;font-weight:400;line-height:1.5;letter-spacing:0;white-space:pre-line;margin-top:25px}
+.identity-font-reason{font-size:24px;line-height:1.5;font-weight:500;margin-top:26px;color:#654B3C}
+.identity-font-points{display:flex;gap:24px;font-size:22px;line-height:1.5;color:#796E63;margin-top:17px}
+.identity .footnote{font-size:17px;bottom:80px;color:#796E63}
+.identity .footer{color:#796E63}

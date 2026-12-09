@@ -1,0 +1,136 @@
+/* v14: 관찰 증거, 짧은 문제 정의, 화면 안의 선택을 중심으로 구성.
+   레퍼런스의 색/콘텐츠가 아니라 사진 비중·확대 주석·세로 화면 연속성을 참고. */
+.which .headline{left:90px;top:176px;font-size:82px;max-width:660px}
+.which .question-sub{left:96px;top:365px;font-size:32px;line-height:1.65;color:#BFAF9F}
+.evidence-button{position:absolute;left:850px;top:265px;width:650px;margin:0;padding:32px 20px 20px;background:#EDE3DA;box-shadow:18px 20px 0 #FFC19A}
+.evidence-button img{display:block;width:100%;height:auto}
+.which .voice-bubble{position:absolute;top:-93px;right:48px;bottom:auto;padding:20px 40px;background:#9D5136;color:#fff;font-size:48px;line-height:1;font-weight:700}
+.which .voice-bubble::before{top:auto;bottom:-22px;right:43px;left:auto;border:12px solid transparent;border-top-color:#9D5136}
+.evidence-answer{position:absolute;left:855px;top:670px;font-size:37px;font-weight:650;letter-spacing:-.04em;color:#654B3C}
+.which .footnote{left:850px;right:70px;bottom:85px;font-size:17px}
+.information .headline{font-size:65px;top:74px;line-height:1.24}
+.information .info-row{left:95px;top:347px;width:285px;gap:7px}
+.information .info-tile{height:109px;padding:13px 17px;display:block}
+.information .info-tile .n{font-size:15px;margin:0 0 11px}.information .info-tile h3{font-size:27px}
+.information .info-line{left:95px;top:629px;width:300px;font-size:25px;line-height:1.6}
+.information .problem-cases{left:445px;right:75px;top:302px;gap:26px}
+.information .problem-crop{height:323px;padding:9px;background:#F4EEE8;border:0}
+.information .problem-case:first-child .problem-crop{padding-top:83px}
+.information .problem-case:first-child .problem-crop img{height:220px}
+.information .problem-case h3{font-size:27px;line-height:1.45;margin-top:23px;letter-spacing:-.045em}
+.information .problem-case figcaption{font-size:18px;line-height:1.5;margin-top:13px}
+.information .problem-voice{top:16px;padding:15px 10px;font-size:30px}
+.information .footnote{font-size:17px;bottom:85px}
+.field .headline{font-size:72px;top:105px;width:600px}
+.field .field-tag{top:318px;left:100px;font-size:28px;color:#9D5136;font-weight:550}
+.field .field-gallery{left:700px;right:70px;top:126px;gap:22px}
+.field .field-photo img{height:514px;border:0;box-shadow:11px 14px 0 #DCC3AD}
+.field .field-photo figcaption{font-size:20px;margin-top:26px}
+.field .field-findings{top:440px;gap:25px;width:520px}
+.field .field-finding{padding-top:21px}.field .field-finding p{font-size:28px}
+.users{background:#9D5136;color:#FAF7F2}
+.users .headline{top:75px;font-size:76px;line-height:1.2}
+.users .user-grid{top:353px;left:100px;right:100px;gap:0}
+.users .user-cell{padding:0 37px;border-left:1px solid #FFFFFF40;height:369px}
+.users .user-cell:first-child{padding-left:0}.users .user-cell:last-child{padding-right:0}
+.users .user-name{font-size:23px;color:#EBD3C0;margin:0}
+.users .user-action{font-size:66px;font-weight:740;margin:22px 0 27px;letter-spacing:-.06em}
+.users .user-need{font-size:26px;color:#FAF7F2;margin:23px 0 0}
+.requirement-visual{height:132px;display:flex;align-items:center;gap:17px}
+.requirement-0{flex-direction:column;justify-content:center;align-items:flex-start;gap:15px}
+.reading-wave{height:73px;display:flex;gap:8px;align-items:center}.reading-wave i{display:block;width:8px;border-radius:5px;background:#FFC19A}
+.requirement-0>span{font-size:23px;font-weight:350;color:#EBD3C0}
+.requirement-1{gap:34px}.type-small{font-size:58px;color:#DCC3AD;font-weight:400}.type-large{font-size:111px;line-height:1;background:#FAF7F2;color:#211E1A;padding:2px 15px 12px;font-weight:700}
+.users .requirement-2 .icon{width:93px;height:93px;margin:0;color:#FFC19A}
+.access-checks{display:grid;gap:13px}.access-checks span{padding:9px 19px;border:1px solid #EBD3C077;font-size:24px;color:#FAF7F2}
+.users .footnote{font-size:17px;bottom:87px}
+.connection{background:#211E1A}
+.connection .headline{left:100px;top:83px;font-size:80px;line-height:1.24}
+.problem-journey{position:absolute;left:100px;right:100px;top:369px;display:grid;grid-template-columns:repeat(3,1fr);gap:45px}
+.journey-connection{position:absolute;left:0;right:0;top:31px;height:2px;background:#6D5A4D}
+.problem-stop{position:relative;padding-top:0}
+.stop-number{position:relative;display:flex;align-items:center;justify-content:center;width:64px;height:64px;border:1px solid #BFAF9F;border-radius:50%;background:#211E1A;font-size:24px;color:#FFC19A}
+.problem-stop h3{margin-top:36px;font-size:38px;font-weight:640;letter-spacing:-.045em}
+.problem-stop p{margin-top:17px;font-size:28px;color:#BFAF9F}
+.own-device{position:absolute;left:100px;right:100px;top:668px;border-top:1px solid #6D5A4D;padding-top:27px;display:flex;align-items:center;gap:19px;font-size:30px;font-weight:500;color:#FFC19A}
+.own-device .icon{width:41px;height:41px;color:#FFC19A}.connection .footnote{font-size:17px;bottom:85px}
+/* 8: 정보의 확실성을 화면의 실제 항목에 연결. 7→8 공유 기기 유지. */
+.visit{background:linear-gradient(90deg,#FAF7F2 0 34%,#EFE0D3 34%)}
+.visit .headline{left:90px;top:100px;width:510px;font-size:69px;line-height:1.28}
+.visit .visit-index{left:95px;top:429px;gap:39px}
+.visit .visit-fact{padding-left:19px;border-left:3px solid #654B3C}
+.visit .visit-fact small{margin:0 0 14px;font-size:21px;color:#796E63}
+.visit .visit-fact p{font-size:29px;font-weight:600;letter-spacing:-.04em}
+.visit .fact-1{border-color:#E77B55}.visit .fact-1 p{color:#9D5136}
+.visit-list{position:absolute;left:630px;top:235px;width:230px;height:498px;box-shadow:10px 14px 0 #654B3C15}
+.visit .visit-phone{left:1050px;top:168px;width:290px!important;height:606px!important}
+.visit-route{position:absolute;left:630px;top:170px;font-size:26px;font-weight:620;color:#654B3C}
+.visit .route-detail{left:1050px;top:109px}
+.visit-arrow{position:absolute;left:916px;top:430px;font-size:52px;font-weight:300;color:#9D5136}
+.visit .footnote{left:630px;right:55px;bottom:83px;font-size:16px}
+/* 9: 같은 메뉴가 선택→수정→최종 확인으로 이어지는 큰 세로 화면. */
+.choose .headline{left:90px;top:65px;font-size:66px;max-width:none;line-height:1.15}
+.choose .headline .line{display:inline}.choose .headline .line+.line{margin-left:.2em}
+.demo-task{position:absolute;left:95px;top:245px;width:390px}
+.task-store{font-size:21px;color:#BFAF9F;margin-bottom:25px}.demo-task h3{font-size:42px;color:#FFC19A;font-weight:650;letter-spacing:-.04em}
+.task-choice{font-size:36px;line-height:1.45;font-weight:450;margin-top:24px}
+.task-price{margin-top:46px;border-top:1px solid #67594D;padding-top:22px;display:grid;gap:13px;font-size:23px;color:#BFAF9F}
+.task-price strong{margin-top:10px;font-size:50px;font-weight:650;color:#FFC19A;letter-spacing:-.045em}
+.choose .demo-grid{top:155px;left:610px;right:75px;grid-template-columns:repeat(3,260px);gap:38px;justify-content:space-between}
+.choose .demo-step{height:40px;font-size:27px!important;margin-bottom:20px;display:flex;align-items:baseline;gap:12px}
+.choose .demo-step span{font-size:18px;margin:0}.choose .demo-step b{font-weight:600}
+.choose .demo-grid .media-slot{position:relative;width:100%;height:auto;aspect-ratio:390/844;margin:0;border-radius:18px!important;background:#FAF8F5;overflow:hidden;box-shadow:11px 12px 0 #FFFFFF09}
+.choose .wireframe-screen{object-fit:contain}
+.demo-screen-caption{font-size:20px;font-weight:450;color:#BFAF9F;margin-top:18px;line-height:1.4;letter-spacing:-.03em}
+.choose .panel-2 .media-slot{aspect-ratio:390/224;margin-top:137px;border-radius:13px!important;overflow:visible}
+.summary-label{font-size:21px;color:#BFAF9F;margin-top:33px}
+.summary-price{font-size:58px;font-weight:650;letter-spacing:-.055em;color:#FFC19A;margin-top:14px;line-height:1.1}
+.choose .panel-2 .demo-screen-caption{margin-top:22px}
+.choose .footnote{left:95px;right:auto;bottom:85px;font-size:16px;max-width:390px;line-height:1.5}
+/* 10: 주문 전송과 매장 접수를 구분하는 실제 설계 상태. 결제 UI는 크롭 제외. */
+.delivery{background:#9D5136;color:#FAF7F2}
+.delivery .headline{left:95px;top:100px;max-width:800px;font-size:77px;line-height:1.25}
+.delivery .dual-demo{left:1080px;right:auto;top:155px;display:block;width:340px}
+.delivery .dual-demo .media-slot{width:340px;height:auto;aspect-ratio:390/597;padding:0;box-shadow:14px 15px 0 #663F3055;border-radius:20px!important}
+.order-state-story{position:absolute;left:100px;top:405px;display:flex;align-items:center;gap:25px}
+.order-state{padding:24px 28px;width:307px;min-height:176px;border:1px solid #DCC3AD88}
+.state-0{background:#FAF7F2;color:#2F2A24}.state-1{color:#FAF7F2}
+.order-state small{font-size:18px;color:inherit;opacity:.65}.order-state h3{margin:15px 0 18px;font-size:48px;font-weight:650;letter-spacing:-.05em}.order-state p{font-size:23px;font-weight:400;letter-spacing:-.035em}
+.state-arrow{font-size:43px;font-weight:300;color:#FFC19A}
+.delivery .transfer-label{left:100px;right:auto;top:670px;background:transparent;padding:0;text-align:left;color:#FFC19A;font-size:31px;font-weight:550}
+.order-waiting{position:absolute;left:1080px;top:719px;color:#FFC19A;font-size:30px;font-weight:600;border-bottom:2px solid #FFC19A;padding-bottom:12px;width:340px}
+.delivery .footnote{left:100px;bottom:85px;font-size:17px;color:#EBD3C0}
+/* 11: 지도/목록은 같은 정보를, 표시 설정은 필요한 조건을 선택. */
+.modes{background:#FAF7F2}
+.modes .headline{left:95px;top:95px;font-size:72px;max-width:650px;line-height:1.25}
+.modes .mode-grid{left:840px;right:85px;top:140px;display:grid;grid-template-columns:repeat(2,260px);gap:65px;justify-content:space-between}
+.mode-name{font-size:27px;color:#654B3C;font-weight:600;margin-bottom:22px}
+.modes .mode-grid .media-slot{width:100%;height:auto;aspect-ratio:390/844;padding:0;box-shadow:10px 12px 0 #654B3C12;border-radius:17px!important}
+.mode-settings{position:absolute;left:100px;top:400px;width:402px;transform-origin:left;box-shadow:10px 12px 0 #DCC3AD}
+.mode-settings img{display:block;width:100%;height:auto;border-radius:16px}
+.modes .mode-caption{left:100px;top:694px;font-size:27px;line-height:1.6;font-weight:500;width:600px}
+.modes .footnote{left:840px;right:65px;bottom:84px;font-size:16px;line-height:1.5}
+/* 전체 앱 화면은 입체 목업 안에. 확대 설정 조각만 보조 주석으로 유지. */
+.app-mockup .device-body{transform:rotateY(-6deg) rotateX(2deg)}
+.app-mockup .device-reflection{background:linear-gradient(115deg,#FFFFFF15,transparent 38%,transparent 75%,#FFFFFF05)}
+.visit .visit-list{left:619px;top:224px;width:252px;height:520px;box-shadow:none}
+.choose .demo-grid{left:596px;right:70px;grid-template-columns:repeat(3,280px);gap:40px}
+.choose .demo-grid .phone{width:280px;height:580px}
+.choose .demo-screen-caption{margin-top:18px;font-size:19px}
+.choose .focus-2{top:44.7%;height:9%}
+.delivery .dual-demo{left:1100px;top:135px;width:305px}
+.delivery .dual-demo .phone{width:305px;height:636px}
+.delivery .dual-demo .app-screen{mask-image:none}
+.delivery .order-waiting{left:1100px;top:795px;font-size:24px;width:305px;padding-bottom:9px}
+.modes .mode-grid .phone{width:280px;height:580px}
+.modes .mode-grid{left:824px;right:80px;grid-template-columns:repeat(2,280px);gap:65px}
+/* v15: 브라우저 의견 반영. 두 목업의 크기·각도·높이를 맞추고 주문 화면에 집중. */
+.visit .visit-list,.visit .visit-phone{top:180px;width:290px!important;height:606px!important}
+.visit .visit-list{left:620px}.visit .visit-phone{left:1080px}
+.visit .device-body{transform:rotateY(-6deg) rotateX(2deg)}
+.visit .visit-route{left:620px;top:120px}.visit .route-detail{left:1080px;top:120px}
+.visit .visit-arrow{left:966px;top:450px}
+.choose .demo-grid{left:240px;right:240px;top:155px;grid-template-columns:repeat(3,280px);gap:140px}
+.choose .demo-step{height:35px;margin-bottom:14px}
+.choose .demo-screen-caption{margin-top:18px}
+.choose .footnote{left:950px;right:75px;top:111px;bottom:auto;max-width:none;font-size:16px;text-align:right}

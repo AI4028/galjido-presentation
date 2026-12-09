@@ -1,0 +1,136 @@
+/* v6 장면별 검토. 기존 팔레트 유지. 15장만 BI 메인 배경으로 변경. */
+/* 실제 화면이 들어갈 세로형 기기: 두께 18px, 금속 림, 전면 유리와 버튼. */
+.phone,.reveal .phone,.visit .phone{padding:0;border:0;background:transparent;box-shadow:none;perspective:1800px;overflow:visible}
+.phone::before{display:none}.device-body{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(4deg);isolation:auto}
+.device-rim{position:absolute;inset:0;border-radius:43px;background:linear-gradient(100deg,#25282B,#AEB0B1 8%,#45484B 18%,#17191B 82%,#CBCDCF 94%,#424548);border:1px solid #282A2D;backface-visibility:visible}
+.device-rim:first-child{box-shadow:24px 27px 34px #211e1a30}
+.device-front{position:absolute;inset:0;border:3px solid #8C8F91;border-radius:43px;background:#111315;transform:translateZ(2px);overflow:hidden;box-shadow:inset 0 0 0 3px #25272A}
+.device-screen{position:absolute;inset:11px;border-radius:32px;background:#FAF7F2;overflow:hidden}
+.device-screen>.media-slot{border:0!important;background:#EEE9E2!important;border-radius:0!important;width:100%;height:100%;padding:48px 15px 27px;color:#2F2A24}
+.device-screen .slot-title{font-size:25px}.device-screen .slot-state{font-size:16px}.device-screen .icon{width:43px;height:43px}.device-screen .slot-meta{display:none}
+.device-island{position:absolute;left:50%;top:24px;width:86px;height:22px;margin-left:-43px;border-radius:20px;background:#101214;transform:translateZ(2px)}
+.device-island::after{content:'';position:absolute;right:9px;top:6px;width:9px;height:9px;border-radius:50%;background:#1F2C3A;box-shadow:inset 1px 1px 3px #000}
+.device-reflection{position:absolute;inset:0;border-radius:40px;pointer-events:none;background:linear-gradient(115deg,#FFFFFF33 0%,#FFFFFF10 27%,transparent 28%,transparent 70%,#FFFFFF0A 100%);transform:translateZ(3px)}
+.device-button{position:absolute;width:6px;background:linear-gradient(90deg,#8B8E91,#292B2D);border-radius:3px;transform:translateZ(-8px)}
+.device-button.volume{height:62px;left:-4px;top:121px}.device-button.power{height:76px;right:-4px;top:158px}
+.reveal .phone{left:1100px;top:131px;width:300px;height:625px}.reveal-sub{width:710px}.visit-phone{left:875px;top:151px;width:290px!important;height:606px!important}.visit-details{left:1210px;top:273px}
+/* 앱 캡처/시연 자리는 모두 9:19.5 세로형. */
+.choose .headline{left:90px;top:137px;font-size:67px;max-width:500px}.demo-grid{left:625px;right:72px;top:210px;grid-template-columns:repeat(3,1fr);gap:24px}.demo-grid .media-slot{width:220px;height:477px;margin:auto;padding:26px 16px}.demo-step{font-size:20px!important;white-space:nowrap}.demo-step span{margin-right:8px}.demo-grid .slot-title{font-size:25px}.demo-grid .slot-state{font-size:17px}.demo-caption{left:96px!important;right:auto;width:440px;bottom:210px!important;font-size:25px;line-height:1.65}
+.delivery .headline{left:90px;top:138px;font-size:67px;max-width:500px}.delivery .dual-demo{left:625px;right:85px;top:190px;grid-template-columns:240px 100px 240px;justify-content:space-between;gap:25px}.delivery .media-slot{height:520px;width:240px;padding:30px 18px}.delivery .slot-title{font-size:27px}.delivery .slot-state{font-size:18px}.delivery .transfer-label{left:625px;right:85px;top:744px;font-size:22px;padding:14px}.order-packet{left:1040px;top:426px}.delivery .transfer-arrow{font-size:74px}
+.modes .headline{left:100px;top:140px;font-size:72px;max-width:620px}.mode-grid{left:830px;right:80px;top:160px;grid-template-columns:240px 240px;justify-content:space-between;gap:30px}.mode-grid .media-slot{width:240px;height:520px;padding:30px 18px}.mode-grid .slot-title{font-size:27px}.mode-grid .slot-state{font-size:18px}.mode-caption{left:105px;top:500px;font-size:28px;width:590px}
+.reading .headline{top:90px;font-size:70px}.reading-slot{left:300px;top:292px;width:210px;height:455px;padding:25px 16px}.reading-slot .slot-title{font-size:26px}.reading-slot .slot-state{font-size:17px}
+.issue-slot{left:1030px;top:151px;width:250px;height:542px;padding:28px 18px}.issue-slot .slot-title{font-size:27px}.issue-slot .slot-state{font-size:18px}.issue .ring-label{left:1000px;top:727px}
+.compare-grid{top:270px}.compare-grid>div{display:flex;align-items:center;flex-direction:column}.compare-grid h3{font-size:25px;margin-bottom:18px}.compare-grid .media-slot{width:200px;height:433px;padding:25px 16px}.compare-grid .slot-title{font-size:26px}.compare-grid .slot-state{font-size:17px}.recheck{top:784px;font-size:21px}.recheck .pill{font-size:17px}
+/* 13: 시스템의 전달 구조와 고객 화면의 복구 순서를 별도 패널로 표시. */
+.recovery .headline{top:70px;font-size:70px}.recovery-system{position:absolute;left:160px;right:160px;top:322px;display:flex;justify-content:space-between}
+.system-node{width:240px;height:130px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;border:1px solid #67594D;background:#302922;font-size:27px;font-weight:600}.system-node .icon{width:39px;height:39px;color:#DCC3AD}
+.system-links{position:absolute;inset:0;pointer-events:none}.system-links svg{width:100%;height:100%;color:#DCC3AD;fill:none;stroke:currentColor;stroke-width:2}.system-links .acknowledgement{stroke:#E77B55;stroke-dasharray:8 7}
+.send-label,.deliver-label{position:absolute;top:347px;font-size:20px;color:#DCC3AD}.send-label{left:480px}.deliver-label{left:980px}.recovery .failure-label{left:415px;top:484px;font-size:23px;gap:13px;background:#211E1A;padding:6px 14px;color:#FFAA83}.recovery .failure-label b{width:30px;height:30px;border-color:#E77B55;font-size:20px}.ack-label{position:absolute;left:1060px;top:532px;font-size:21px;color:#FFAA83}
+.recovery .recovery-route{left:100px;right:100px;top:605px;height:159px;border:1px solid #67594D;background:#302922;padding:20px 28px;display:block;color:#FAF7F2}.recovery-route h3{font-size:21px;font-weight:550;color:#DCC3AD;margin-bottom:20px}.recovery-steps{display:flex;justify-content:space-between;align-items:center;gap:25px}.recovery-step{display:grid;grid-template-columns:38px auto;gap:5px 12px}.recovery-step strong{font-size:24px;font-weight:600}.recovery-step p{grid-column:2;font-size:18px;color:#BFAF9F}.step-index{font-size:18px;color:#FFC19A;align-self:center}.recovery-next{font-size:32px;color:#FFC19A}.recovery .footnote{bottom:85px;font-size:17px}
+/* 15: 요청대로 이 장의 배경만 BI 메인색으로 변경. 숫자/막대/글자색 유지. */
+.timing{background:#654B3C}.count-digit{display:inline-block;min-width:.63em;text-align:center;transform-origin:center;font-variant-numeric:tabular-nums}
+/* 18: 실발언을 담을 세 개의 대화창. 준비 문구가 실제 인용으로 보이지 않게 표기. */
+.feedback-wall{position:absolute;inset:0}.feedback-bubble{position:absolute;max-width:850px;border:1px solid #D7CFC5;padding:19px 28px 21px;border-radius:20px 20px 20px 4px;background:#FAF7F2;box-shadow:0 9px 25px #654B3C0A}.feedback-bubble::before{content:'';position:absolute;left:-13px;bottom:12px;border:7px solid transparent;border-right-color:#FAF7F2}
+.feedback-who{font-size:17px;color:#83685A}.feedback-text{font-size:29px;line-height:1.5;font-weight:550;letter-spacing:-.025em;margin:9px 0}.feedback-context{font-size:17px;color:#83685A}.bubble-0{left:150px;top:345px;width:790px}.bubble-1{left:720px;top:501px;width:730px;border-radius:20px 20px 4px 20px;background:#EEE0D5}.bubble-1::before{left:auto;right:-13px;border-right-color:transparent;border-left-color:#EEE0D5}.bubble-2{left:240px;top:657px;width:840px}.feedback-status{left:auto;right:115px;top:150px;font-size:18px}
+/* 20: 중앙의 갈지도에서 각 업종으로 분기되는 마인드맵. */
+.expansion .headline{top:74px;font-size:72px}.expansion-network,.expansion-links{position:absolute;inset:0;pointer-events:none}.expansion-links svg{width:100%;height:100%;fill:none;stroke:#DCC3AD;stroke-width:2}.expansion-core{position:absolute;left:685px;top:417px;width:230px;height:230px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:19px;background:#FFC19A;color:#2F2A24;box-shadow:0 12px 45px #663F3020}.expansion-core strong{font-size:54px;font-weight:750;letter-spacing:-.055em}.expansion-core span{font-size:17px}.expansion-leaf{position:absolute;width:320px;height:110px;display:flex;align-items:center;gap:25px;padding:25px;background:#663F30;color:white;border:1px solid #DCC3AD44}.expansion-leaf h3{font-size:32px;font-weight:600}.expansion-leaf .icon{width:43px;height:43px;color:#DCC3AD}.leaf-0{left:210px;top:330px}.leaf-1{left:1070px;top:330px}.leaf-2{left:210px;top:630px}.leaf-3{left:1070px;top:630px}.network-packet{position:absolute;width:12px;height:12px;margin:-6px;background:#FFC19A;border-radius:50%}.expansion .footnote{font-size:17px;bottom:83px}
+/* 21: ref21의 여러 사진을 두 줄로 흘리는 구도. 끝에서는 정지. */
+.thanks .headline{top:85px;font-size:80px}.memory-window{position:absolute;left:0;top:265px;width:1600px;height:432px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}.memory-track{position:absolute;left:0;display:flex;gap:24px;width:max-content}.memory-track.row-0{top:0}.memory-track.row-1{top:226px}.memory-card{flex:none;position:relative;height:200px;background:#DBC6B8;border:5px solid white;box-shadow:0 7px 20px #5E392C16;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;overflow:hidden}.memory-card.shape-0,.memory-card.shape-2{width:440px}.memory-card.shape-1{width:180px}.memory-track.row-1 .memory-card{background:#E0D2C7}.memory-card .icon{width:37px;height:37px;color:#83685A}.memory-card p{font-size:22px;color:#675345}.memory-card small{font-size:16px;color:#83685A}.memory-card img{width:100%;height:100%;object-fit:cover}.thanks-line{top:744px;text-align:center;font-size:23px;line-height:1.6}
+
+/* v7: 사용자 스케치처럼 우상단→좌중단→우하단으로 분산. 글자는 정방향. */
+.feedback .headline{left:90px;top:104px;font-size:78px;max-width:570px}
+.bubble-0{left:710px;top:110px;width:800px;border-radius:20px 20px 4px 20px;text-align:right}
+.bubble-0::before{left:auto;right:-13px;border-right-color:transparent;border-left-color:#FAF7F2}
+.bubble-1{left:105px;top:385px;width:800px;border-radius:20px 20px 20px 4px;text-align:left}
+.bubble-1::before{left:-13px;right:auto;border-left-color:transparent;border-right-color:#EEE0D5}
+.bubble-2{left:710px;top:625px;width:800px;border-radius:20px 20px 4px 20px;text-align:right}
+.bubble-2::before{left:auto;right:-13px;border-right-color:transparent;border-left-color:#FAF7F2}
+.feedback-status{top:315px;right:105px}
+
+.memory-card.has-photo{background:#fff!important}.memory-card.has-photo img{object-fit:contain}
+
+/* v9: provided evidence, real launch screen and BLE development concept. */
+.device-screen>.app-screen{display:block;width:100%;height:100%;object-fit:contain;background:#FAF8F5}
+.audio-replay{position:absolute;right:100px;bottom:84px;border:1px solid #DCC3AD77;border-radius:30px;padding:12px 22px;background:transparent;color:#DCC3AD;font-size:21px;cursor:pointer}
+.audio-status{position:absolute;right:100px;bottom:48px;color:#DCC3AD;font-size:17px}
+.information .headline{left:100px;top:93px;font-size:70px;line-height:1.25}
+.information .info-row{left:100px;right:auto;top:365px;width:455px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.information .info-tile{padding:16px 23px;height:105px;border:0;display:flex;align-items:center;gap:14px}
+.information .info-tile .n{margin:0;font-size:17px}.information .info-tile h3{font-size:31px;white-space:nowrap}
+.information .info-line{left:100px;right:auto;top:640px;width:470px;font-size:25px;line-height:1.6}
+.problem-cases{position:absolute;left:650px;right:75px;top:325px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.problem-case{margin:0;min-width:0}.problem-crop{height:305px;background:#F4EEE8;display:flex;align-items:center;border:1px solid #D7CFC5;padding:7px}
+.problem-crop img{display:block;width:100%;height:100%;object-fit:contain}
+.problem-case h3{margin-top:22px;font-size:25px;line-height:1.4;font-weight:650;letter-spacing:-.045em}
+.problem-case figcaption{margin-top:12px;font-size:17px;color:#796E63;line-height:1.5}
+.information .footnote{font-size:17px;bottom:88px}
+.ble{background:#211E1A;color:#FAF7F2}.ble .headline{left:100px;top:145px;font-size:66px;line-height:1.3;max-width:1100px}
+.ble-eyebrow{position:absolute;left:103px;top:80px;font-size:23px;color:#FFC19A;font-weight:550}
+.ble-development{position:absolute;right:105px;top:80px;border-color:#DCC3AD66;background:transparent;color:#DCC3AD;font-size:19px}
+.ble-stages{position:absolute;left:105px;top:395px;width:460px;display:grid;gap:43px}
+.ble-stage{padding-left:24px;border-left:2px solid #67594D}.ble-stage:last-child{border-color:#FFC19A}
+.ble-stage p{font-size:21px;color:#BFAF9F;margin-bottom:13px}.ble-stage h3{font-size:32px;font-weight:600;letter-spacing:-.04em}.ble-stage:last-child h3{color:#FFC19A}
+.ble-space{position:absolute;left:645px;top:300px;width:835px;height:480px;perspective:1400px}.ble-plane{position:absolute;inset:0;transform-origin:center 70%}.ble-plane svg{width:100%;height:100%}
+.ble-floor-shadow{fill:#0B0908}.ble-floor{fill:#3B3028;stroke:#A17B62;stroke-width:1.5}.ble-grid{fill:none;stroke:#685042;stroke-width:1}
+.ble-rays{fill:none;stroke:#FFC19A;stroke-width:2.4;stroke-linecap:round}.ble-beacons ellipse{fill:#FFC19A16;stroke:#FFC19A;stroke-width:1.2}.ble-beacons circle{fill:#FFAA83;stroke:#FAF7F2;stroke-width:2}
+.ble-user ellipse{fill:#FFC19A;stroke:#FFF1E8;stroke-width:2}.ble-user path{fill:none;stroke:#FFC19A;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.beacon-label{position:absolute;font-size:20px;color:#DCC3AD}.beacon-a{left:148px;top:158px}.beacon-b{left:400px;top:70px}.beacon-c{left:640px;top:200px}
+.ble-user-label{position:absolute;left:300px;top:334px;padding:9px 13px;background:#211E1ACC;color:#FFC19A;font-size:21px;white-space:nowrap}
+.ble-takeaway{position:absolute;left:105px;top:723px;font-size:24px;color:#DCC3AD}
+.ble .footnote{bottom:88px;font-size:17px;color:#BFAF9F}.ble .footer{color:#BFAF9F}
+.reading-tech{position:absolute;left:100px;top:753px;font-size:23px;color:#654B3C}
+.reading .footnote{font-size:17px;bottom:82px}
+.recovery-tech{position:absolute;left:105px;top:790px;font-size:19px;color:#DCC3AD}
+.recovery .footnote{bottom:65px;font-size:15px}
+@media print{.audio-replay,.audio-status{display:none!important}}
+.information .info-tile{min-height:0}
+/* v10: evidence speech, real field photos, continuous BLE and quotation bubbles. */
+.problem-crop{position:relative}.problem-case:first-child .problem-crop{padding-top:80px;align-items:flex-end}.problem-case:first-child .problem-crop img{height:185px;object-position:center bottom}
+.problem-voice{position:absolute;top:19px;left:calc(50% - 54px);width:108px;padding:15px 10px;background:#FFC19A;color:#211E1A;text-align:center;font-size:30px;font-weight:700;line-height:1}
+.problem-voice::after{content:'';position:absolute;left:24px;bottom:-15px;border-left:14px solid transparent;border-right:14px solid transparent;border-top:17px solid #FFC19A}
+.field .headline{left:95px;top:100px;width:600px;font-size:76px}.field .field-tag{top:335px;left:100px;font-size:25px}
+.field-gallery{position:absolute;left:710px;top:142px;right:80px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.field-photo{margin:0;min-width:0}.field-photo img{display:block;width:100%;height:470px;object-fit:cover;border:6px solid #fff;box-shadow:0 12px 30px #654B3C16}.field-photo figcaption{margin-top:20px;font-size:20px;line-height:1.45;color:#796E63}
+.field-findings{position:absolute;left:105px;top:480px;width:545px;display:grid;gap:21px}.field-finding{display:flex;gap:20px;align-items:center;border-top:1px solid #D7CFC5;padding-top:19px}.field-finding span{font-size:19px;color:#9D5136}.field-finding p{font-size:29px;font-weight:600}.field .footnote{font-size:18px}
+.ble-beacons .ble-pulse{fill:none;stroke:#FFC19A;stroke-width:1.6}.ble-user .ble-direction-pulse{stroke:#FFF1E8;stroke-width:3;fill:none}
+.feedback-bubble{border:0;border-radius:30px;padding:23px 32px 25px;box-shadow:0 8px 22px #654B3C10;overflow:visible}
+.bubble-0,.bubble-2{border-radius:30px 30px 8px 30px;background:#fffdf9}.bubble-1{border-radius:30px 30px 30px 8px;background:#E6CFBE}
+.feedback-bubble::before{content:none}.feedback-bubble::after{content:'';position:absolute;bottom:8px;width:39px;height:32px;background:inherit;clip-path:polygon(0 0,100% 100%,0 75%)}
+.bubble-0::after,.bubble-2::after{right:-27px}.bubble-1::after{left:-27px;transform:scaleX(-1)}
+.feedback-who{font-size:18px}.feedback-text{font-size:30px}.feedback-context{font-size:18px}
+.media-slot.has-screen{padding:0!important;border:0!important;overflow:hidden;background:#FAF8F5!important;border-radius:0!important}
+.wireframe-screen{display:block;width:100%;height:100%;object-fit:contain}
+.choose .footnote,.modes .footnote{font-size:17px;bottom:88px}.choose .footnote{color:#BFAF9F}
+.field-photo figcaption{max-width:100%}
+
+/* v11: real QA excerpts; A/B are two response records, not three speakers. */
+.feedback-text{font-size:27px;line-height:1.5;word-break:keep-all}
+.feedback-status{top:385px;right:105px;width:540px;text-align:right}
+.feedback-status .pill{font-size:20px;background:#654B3C;color:#fff;border-color:#654B3C}
+.feedback-followup{margin-top:17px;color:#83685A;font-size:21px;line-height:1.6}
+.bubble-0{top:95px}.bubble-1{top:410px}.bubble-2{top:650px}
+
+/* v12: restore response context, preserve full original responses in notes. */
+.feedback .headline{left:90px;top:90px;font-size:70px;max-width:570px}
+.feedback-bubble{padding:22px 29px 23px}
+.feedback .bubble-0{left:720px;top:75px;width:790px}
+.feedback .bubble-1{left:105px;top:350px;width:595px;text-align:left;background:#E6CFBE}
+.feedback .bubble-2{left:760px;top:465px;width:750px;text-align:left;background:#FFFCF7}
+.feedback-text{font-size:25px;line-height:1.55;margin:12px 0;letter-spacing:-.025em}
+.feedback .bubble-0 .feedback-text{text-align:left}
+.feedback-who{font-size:18px;line-height:1.35}.feedback-context{font-size:17px;line-height:1.5}
+.feedback-points{margin:14px 0;padding-left:24px;display:grid;gap:11px;font-size:25px;line-height:1.5;letter-spacing:-.025em}
+.feedback .feedback-status{left:105px;right:auto;top:760px;width:590px;text-align:left}
+.feedback-followup{font-size:18px;margin-top:13px}
+.qa-full-response{margin:25px 0;padding:20px 24px;background:white;border-left:3px solid #654B3C}
+.qa-full-response h4{font-size:17px;margin:24px 0 10px;color:#654B3C}.qa-original-value{white-space:pre-wrap!important;overflow-wrap:anywhere}
+
+.feedback .feedback-status{top:770px}
+
+/* v13: user-authored three bubbles, light body and selective emphasis. */
+.feedback-text{font-weight:300;font-size:28px;line-height:1.6;letter-spacing:-.025em}
+.feedback-text strong{font-weight:650}
+.feedback .bubble-0{left:710px;top:100px;width:800px;text-align:left}
+.feedback .bubble-1{left:105px;top:395px;width:800px;text-align:left}
+.feedback .bubble-2{left:710px;top:625px;width:800px;text-align:left}
+.feedback .feedback-status{top:730px;width:540px}
+.feedback .bubble-2{top:600px}

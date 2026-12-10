@@ -39,9 +39,9 @@
     update();const start=index*deck.sceneDuration,end=anchor(index,step);
     // A media build swaps only the right exhibit. Keep the completed title and copy in place.
     settled=Boolean(slide.fieldDemo&&outgoing===index)||!(animate&&!reduced&&!renderMode&&!printMode);
-    syncFieldDemo();
-    if(settled){window.__seek(start+end);if(shouldPlayButton)playButtonAudio();if(ambient)startAmbient(end);return;}
+    if(settled){syncFieldDemo();window.__seek(start+end);if(shouldPlayButton)playButtonAudio();if(ambient)startAmbient(end);return;}
     const transition=outgoing!==index?transitions.begin(outgoing,index):null;
+    syncFieldDemo();
     const transitionSeconds=transition?.config.seconds||0;
     const branch=transition?.config.type.startsWith('branch');
     // Open the card surface first, then reveal the destination's own content.

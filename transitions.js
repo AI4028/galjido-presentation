@@ -66,6 +66,16 @@ window.GALJIDO_TRANSITIONS=(()=>{
  function begin(from,to){
   clear();const config=spec(from,to),outgoing=DECK_SCENES[from].el,incoming=DECK_SCENES[to].el;
   const previous=stripIds(outgoing.cloneNode(true));previous.style.display='block';rootStyles(previous);previous.inert=true;previous.setAttribute('aria-hidden','true');
+  // Hold the displayed video frame during the exit fade, without cloning a second player.
+  const videoCopies=previous.querySelectorAll('video.field-demo-video');
+  outgoing.querySelectorAll('video.field-demo-video').forEach((video,n)=>{
+   const copy=videoCopies[n];
+   if(!video.parentElement.hidden&&video.readyState>=2){
+    const still=document.createElement('canvas');still.width=video.videoWidth;still.height=video.videoHeight;
+    still.className=video.className;still.style.cssText=video.style.cssText;still.setAttribute('aria-hidden','true');
+    still.getContext('2d').drawImage(video,0,0);copy.replaceWith(still);
+   }else copy.removeAttribute('src');
+  });
   const source=config.source?outgoing.querySelector(config.source):null,target=config.target?incoming.querySelector(config.target):null;
   // 다음 장이 숨겨진 상태에서도 정확한 목표 사각형을 구한다. 측정 후 엔진의 초기 상태로 돌린다.
   let shared=null;

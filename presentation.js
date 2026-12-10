@@ -18,6 +18,17 @@
     buttonAudio.play().catch(()=>{status.textContent='음성 다시 듣기를 눌러 주세요';});
   }
   document.addEventListener('click',event=>{if(event.target.closest('[data-replay-audio="button"]'))playButtonAudio();});
+  function syncFieldDemo(){
+    scenes.forEach((scene,n)=>{
+      const layer=scene.el.querySelector('.field-demo');if(!layer)return;
+      const video=layer.querySelector('video'),active=n===index&&step===1;
+      const wasActive=!layer.hidden;
+      layer.hidden=!active;scene.el.classList.toggle('show-field-demo',active);
+      const gif=scene.el.querySelector('.approach-demo');gif.inert=active;gif.setAttribute('aria-hidden',String(active));
+      if(!active){video.pause();if(video.currentTime)video.currentTime=0;}
+      else if(!wasActive){video.currentTime=0;video.play().catch(()=>{});}
+    });
+  }
   function go(target,{step:requested=0,final=false,animate=false,ambient=animate,playAudio=false}={}){
     if(!ready)return;cancelAnimationFrame(frame);ambientRunning=false;transitions.clear();
     const outgoing=index,outgoingStep=step;stopAudio();
@@ -26,7 +37,9 @@
     scenes.forEach((s,n)=>{s.el.inert=n!==index;s.el.setAttribute('aria-hidden',String(n!==index));});
     const shouldPlayButton=playAudio&&slide.id==='button'&&!renderMode&&!printMode;
     update();const start=index*deck.sceneDuration,end=anchor(index,step);
-    settled=!(animate&&!reduced&&!renderMode&&!printMode);
+    // A media build swaps only the right exhibit. Keep the completed title and copy in place.
+    settled=Boolean(slide.fieldDemo&&outgoing===index)||!(animate&&!reduced&&!renderMode&&!printMode);
+    syncFieldDemo();
     if(settled){window.__seek(start+end);if(shouldPlayButton)playButtonAudio();if(ambient)startAmbient(end);return;}
     const transition=outgoing!==index?transitions.begin(outgoing,index):null;
     const transitionSeconds=transition?.config.seconds||0;
@@ -48,7 +61,7 @@
   }
 
   function startAmbient(from){
-    if(reduced||renderMode||printMode||!['thanks','ble','users','proximity','floor-demo','expansion'].includes(deck.slides[index].kind))return;
+    if(reduced||renderMode||printMode||(deck.slides[index].fieldDemo&&step===1)||!['thanks','ble','users','proximity','floor-demo','expansion'].includes(deck.slides[index].kind))return;
     const scene=scenes[index],activeIndex=index;let origin;ambientRunning=true;
     const tick=now=>{
       if(index!==activeIndex||reduced){ambientRunning=false;return;}

@@ -551,8 +551,12 @@ window.DECK = {
       "kind": "proximity",
       "title": "매장 가까이에서는\n방향과 거리를.",
       "seconds": 22,
-      "steps": 1,
-      "needs": []
+      "steps": 2,
+      "needs": [],
+      "fieldDemo": {
+        "src": "videos/ble-field-demo.mp4",
+        "poster": "images/demos/ble-field-demo-poster.jpg"
+      }
     },
     {
       "id": "ble",

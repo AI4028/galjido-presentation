@@ -204,7 +204,16 @@
         case 'proximity':{
           title();r(text(el,'p','proximity-message','매장 주변에서는\n방향과 남은 거리를 확인합니다.')).style.whiteSpace='pre-line';
           const detail=h('div','proximity-detail',el);text(detail,'h3','','BLE 기반 현장 안내');text(detail,'p','','가까워지면 색과 글로\n근접 상태를 확인합니다.').style.whiteSpace='pre-line';r(detail,2);
-          r(recording(el,'approach','approach-demo'));break;
+          r(recording(el,'approach','approach-demo'));
+          if(slide.fieldDemo){
+            const layer=h('div','field-demo',el);layer.hidden=true;
+            const video=h('video','field-demo-video',layer);
+            video.src=slide.fieldDemo.src;video.poster=slide.fieldDemo.poster;
+            video.preload='metadata';video.muted=true;video.defaultMuted=true;video.playsInline=true;
+            video.setAttribute('aria-label','비콘에 가까워지며 방향과 거리를 확인하는 현장 시연 영상');
+            video.addEventListener('click',event=>{event.stopPropagation();window.DECK_API?.next();});
+          }
+          break;
         }
         case 'floor-demo':{
           title();r(text(el,'p','floor-demo-description','층별 비콘으로 현재 층을 추정하고,\n목적지 층으로 안내합니다.')).style.whiteSpace='pre-line';
